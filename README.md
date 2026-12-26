@@ -1,7 +1,7 @@
 # Hello! 👋
 
 My name is Josef Ondrej and I enjoy building useful mathematical and machine learning models.
-I am self-employed and open to freelance projects.
+I am self-employed.
 
 I have a solid background in mathematics ➗, particularly in statistics and probability theory, from my studies at
 the Charles University in Prague. But besides solving math problems I also certainly do not shy away from scraping
