@@ -14,8 +14,9 @@ I also spent a couple of years promoting the use of MLOps at sports betting comp
 ⚾ [Tipsport](https://www.tipsport.cz/) mainly using Jenkins, Docker, OpenShift, ArgoCD, MLFlow and Helm Charts while
 also developing models for predicting sports matches outcomes in Tensorflow and PyTorch.
 
-After that I joined [TGW Logistics](https://www.tgw-group.com/), where I worked on palletizing algorithms 📦, built an
-interpreter for the Gupta language to migrate legacy software and created a tool that predicts assembly hours.
+After that I joined [TGW Logistics](https://www.tgw-group.com/), where I worked on palletizing algorithms 📦 and on a
+depalletizing robot 🤖 that finds cartons with 3D vision and moves them from incoming pallets into totes. You can watch it
+in [this video](https://www.youtube.com/watch?v=ZNKiUjCwHJE).
 
 My language of choice is Python 🐍 but I have also worked a lot with Java and have some experience also with
 R, JavaScript, Groovy (for Jenkins plugins), C# and a few others.
